@@ -15,8 +15,8 @@ bash                           5.3-2ubuntu1                           deb
 bash-completion                1:2.16.0-8build1                       deb                         
 beautifulsoup4                 4.15.0                                 python                      
 bs4                            0.0.2                                  python                      
-bsdutils                       1:2.41.3-3ubuntu2.2                    deb                         
-ca-certificates                20260816ubuntu0.26.04.2                deb                         
+bsdutils                       1:2.41.3-3ubuntu2.4                    deb                         
+ca-certificates                20261130ubuntu0.26.04.1                deb                         
 catatonit                      0.2.1-2build1                          deb                         
 certifi                        2026.11.20                             python                      
 cffi                           2.1.1                                  python                      
@@ -30,7 +30,7 @@ coreutils                      9.5-1ubuntu2+0.0.0~ubuntu25            deb
 coreutils-from-uutils          0.0.0~ubuntu25                         deb                         
 cron                           3.0pl1-200ubuntu1                      deb                         
 cron-daemon-common             3.0pl1-200ubuntu1                      deb                         
-cryptography                   50.0.2                                 python                      
+cryptography                   51.0.0                                 python                      
 curl                           8.18.0-1ubuntu2.8                      deb                         
 curl-cffi                      0.17.0                                 python                      
 dash                           0.5.12-12ubuntu3                       deb                         
@@ -98,8 +98,8 @@ jaraco-functools               4.6.0                                  python
 jaraco-logging                 3.4.0                                  python                      
 jaraco-stream                  3.0.4                                  python                      
 jaraco-text                    4.3.0                                  python                      
-jq                             1.8.1-4ubuntu2                         deb                         
-krb5-locales                   1.22.1-2ubuntu4.1                      deb                         
+jq                             1.8.1-4ubuntu2.1                       deb                         
+krb5-locales                   1.22.1-2ubuntu4.3                      deb                         
 langid                         1.1.6                                  python                      
 lazylibrarian                  2026.9.19                              python     (+1 duplicate)   
 less                           668-1build1                            deb                         
@@ -114,7 +114,7 @@ libaudit1                      1:4.1.2-1ubuntu0.1                     deb
 libavahi-client3               0.8-18ubuntu1.1                        deb                         
 libavahi-common-data           0.8-18ubuntu1.1                        deb                         
 libavahi-common3               0.8-18ubuntu1.1                        deb                         
-libblkid1                      2.41.3-3ubuntu2.2                      deb                         
+libblkid1                      2.41.3-3ubuntu2.4                      deb                         
 libbrotli1                     1.2.0-3ubuntu0.1                       deb                         
 libbsd0                        0.12.2-2build2                         deb                         
 libbz2-1.0                     1.0.8-6ubuntu0.1                       deb                         
@@ -151,7 +151,7 @@ libgpg-error0                  1.58-2                                 deb
 libgs-common                   10.06.0~dfsg-3ubuntu1.2                deb                         
 libgs10                        10.06.0~dfsg-3ubuntu1.2                deb                         
 libgs10-common                 10.06.0~dfsg-3ubuntu1.2                deb                         
-libgssapi-krb5-2               1.22.1-2ubuntu4.1                      deb                         
+libgssapi-krb5-2               1.22.1-2ubuntu4.3                      deb                         
 libhogweed6t64                 3.10.2-1                               deb                         
 libice6                        2:1.1.1-1build1                        deb                         
 libidn12                       1.43-2ubuntu0.26.04.1                  deb                         
@@ -161,11 +161,11 @@ libjbig0                       2.1-6.1ubuntu3                         deb
 libjbig2dec0                   0.20-1ubuntu0.26.04.1                  deb                         
 libjpeg-turbo8                 2.1.5-4ubuntu4                         deb                         
 libjpeg8                       8c-2ubuntu12                           deb                         
-libjq1                         1.8.1-4ubuntu2                         deb                         
-libk5crypto3                   1.22.1-2ubuntu4.1                      deb                         
+libjq1                         1.8.1-4ubuntu2.1                       deb                         
+libk5crypto3                   1.22.1-2ubuntu4.3                      deb                         
 libkeyutils1                   1.6.3-6ubuntu3                         deb                         
-libkrb5-3                      1.22.1-2ubuntu4.1                      deb                         
-libkrb5support0                1.22.1-2ubuntu4.1                      deb                         
+libkrb5-3                      1.22.1-2ubuntu4.3                      deb                         
+libkrb5support0                1.22.1-2ubuntu4.3                      deb                         
 libksba8                       1.6.7-2build1                          deb                         
 libldap-common                 2.6.10+dfsg-1ubuntu5                   deb                         
 libldap2                       2.6.10+dfsg-1ubuntu5                   deb                         
@@ -175,10 +175,10 @@ liblzma5                       5.8.3-1ubuntu0.1                       deb
 libmagic-mgc                   1:5.46-5build2                         deb                         
 libmagic1t64                   1:5.46-5build2                         deb                         
 libmd0                         1.1.0-2build4                          deb                         
-libmount1                      2.41.3-3ubuntu2.2                      deb                         
+libmount1                      2.41.3-3ubuntu2.4                      deb                         
 libncursesw6                   6.6+20251231-1                         deb                         
 libnettle8t64                  3.10.2-1                               deb                         
-libnghttp2-14                  1.68.0-2ubuntu0.2                      deb                         
+libnghttp2-14                  1.68.0-2ubuntu0.3                      deb                         
 libnpth0t64                    1.8-3build1                            deb                         
 libonig5                       6.9.10-1build1                         deb                         
 libopenjp2-7                   2.5.4-1ubuntu0.1                       deb                         
@@ -199,9 +199,9 @@ libpython3.14-minimal          3.14.4-1ubuntu0.2                      deb
 libpython3.14-stdlib           3.14.4-1ubuntu0.2                      deb                         
 libreadline8t64                8.3-4                                  deb                         
 librtmp1                       2.4+20151223.gitfa8646d.1-3            deb                         
-libsasl2-2                     2.1.28+dfsg1-9ubuntu3                  deb                         
-libsasl2-modules               2.1.28+dfsg1-9ubuntu3                  deb                         
-libsasl2-modules-db            2.1.28+dfsg1-9ubuntu3                  deb                         
+libsasl2-2                     2.1.28+dfsg1-9ubuntu3.1                deb                         
+libsasl2-modules               2.1.28+dfsg1-9ubuntu3.1                deb                         
+libsasl2-modules-db            2.1.28+dfsg1-9ubuntu3.1                deb                         
 libseccomp2                    2.6.0-2ubuntu5                         deb                         
 libselinux1                    3.9-4build1                            deb                         
 libsemanage-common             3.9-1build1                            deb                         
@@ -209,8 +209,8 @@ libsemanage2                   3.9-1build1                            deb
 libsepol2                      3.9-2                                  deb                         
 libsharpyuv0                   1.5.0-0.1build1                        deb                         
 libsm6                         2:1.2.6-1build1                        deb                         
-libsmartcols1                  2.41.3-3ubuntu2.2                      deb                         
-libsqlite3-0                   3.46.1-9ubuntu0.4                      deb                         
+libsmartcols1                  2.41.3-3ubuntu2.4                      deb                         
+libsqlite3-0                   3.46.1-9ubuntu0.5                      deb                         
 libss2                         1.47.2-3ubuntu4                        deb                         
 libssh2-1t64                   1.11.1-1ubuntu0.26.04.4                deb                         
 libssl3t64                     3.5.5-1ubuntu3.7                       deb                         
@@ -221,7 +221,7 @@ libtiff6                       4.7.0-3ubuntu5.1                       deb
 libtinfo6                      6.6+20251231-1                         deb                         
 libudev1                       259.9-0ubuntu0.1                       deb                         
 libunistring5                  1.3-2build1                            deb                         
-libuuid1                       2.41.3-3ubuntu2.2                      deb                         
+libuuid1                       2.41.3-3ubuntu2.4                      deb                         
 libwebp7                       1.5.0-0.1build1                        deb                         
 libx11-6                       2:1.8.13-1ubuntu0.1                    deb                         
 libx11-data                    2:1.8.13-1ubuntu0.1                    deb                         
@@ -234,7 +234,7 @@ libxt6t64                      1:1.2.1-1.3build1                      deb
 libxxhash0                     0.8.3-2build1                          deb                         
 libzstd1                       1.5.7+dfsg-3                           deb                         
 locales                        2.43-2ubuntu2.7                        deb                         
-login                          1:4.16.0-2+really2.41.3-3ubuntu2.2     deb                         
+login                          1:4.16.0-2+really2.41.3-3ubuntu2.4     deb                         
 login.defs                     1:4.17.4-2ubuntu3                      deb                         
 logsave                        1.47.2-3ubuntu4                        deb                         
 lxml                           6.2.1                                  python                      
@@ -246,7 +246,7 @@ mawk                           1.3.4.20260129-1                       deb
 mdurl                          0.1.2                                  python                      
 media-types                    14.0.0build1                           deb                         
 more-itertools                 11.2.1                                 python                      
-mount                          2.41.3-3ubuntu2.2                      deb                         
+mount                          2.41.3-3ubuntu2.4                      deb                         
 ncurses-base                   6.6+20251231-1                         deb                         
 ncurses-bin                    6.6+20251231-1                         deb                         
 netbase                        6.5build1                              deb                         
@@ -273,7 +273,7 @@ pycparser                      3.12                                   python
 pydantic                       2.14.4                                 python                      
 pydantic-core                  2.50.5                                 python                      
 pygments                       2.21.0                                 python                      
-pyopenssl                      26.4.0                                 python                      
+pyopenssl                      26.5.1                                 python                      
 pyparsing                      3.3.3                                  python                      
 pypdf                          7.2.0                                  python                      
 pysocks                        1.7.1                                  python                      
@@ -315,13 +315,13 @@ tzdata                         2026f-0ubuntu0.26.04.1                 deb
 tzlocal                        5.4.5                                  python                      
 ubuntu-keyring                 2023.11.28.1build1                     deb                         
 urllib3                        2.8.0                                  python                      
-util-linux                     2.41.3-3ubuntu2.2                      deb                         
+util-linux                     2.41.3-3ubuntu2.4                      deb                         
 webencodings                   0.6.1                                  python                      
 wheel                          0.48.0                                 python                      
 x11-common                     1:7.7+26ubuntu1                        deb                         
 xauth                          1:1.1.2-1.1build1                      deb                         
 xfonts-encodings               1:1.0.5-0ubuntu3                       deb                         
 xfonts-utils                   1:7.7+7build1                          deb                         
-xmltodict                      1.0.4                                  python                      
+xmltodict                      1.0.5                                  python                      
 zc-lockfile                    4.1                                    python                      
 zlib1g                         1:1.3.dfsg+really1.3.1-1ubuntu3.2      deb                         
