@@ -217,7 +217,7 @@ libssl3t64                     3.5.5-1ubuntu3.7                       deb
 libstdc++6                     16-20260322-1ubuntu1                   deb                         
 libsystemd0                    259.9-0ubuntu0.1                       deb                         
 libtasn1-6                     4.21.0-2                               deb                         
-libtiff6                       4.7.0-3ubuntu5.1                       deb                         
+libtiff6                       4.7.0-3ubuntu5.2                       deb                         
 libtinfo6                      6.6+20251231-1                         deb                         
 libudev1                       259.9-0ubuntu0.1                       deb                         
 libunistring5                  1.3-2build1                            deb                         
