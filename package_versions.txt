@@ -30,7 +30,7 @@ coreutils                      9.5-1ubuntu2+0.0.0~ubuntu25            deb
 coreutils-from-uutils          0.0.0~ubuntu25                         deb                         
 cron                           3.0pl1-200ubuntu1                      deb                         
 cron-daemon-common             3.0pl1-200ubuntu1                      deb                         
-cryptography                   51.0.0                                 python                      
+cryptography                   51.0.1                                 python                      
 curl                           8.18.0-1ubuntu2.8                      deb                         
 curl-cffi                      0.17.0                                 python                      
 dash                           0.5.12-12ubuntu3                       deb                         
@@ -88,7 +88,7 @@ httpcore                       1.0.9                                  python
 httplib2                       0.32.1                                 python                      
 httpx                          0.29.0                                 python                      
 hyperframe                     6.1.0                                  python                      
-idna                           3.20                                   python                      
+idna                           3.21                                   python                      
 init-system-helpers            1.69                                   deb                         
 irc                            20.5.0                                 python                      
 iso639-lang                    2.6.3                                  python                      
@@ -190,7 +190,7 @@ libpam0g                       1.7.0-5ubuntu3.2                       deb
 libpaper-utils                 2.2.5-0.3maysync1                      deb                         
 libpaper2                      2.2.5-0.3maysync1                      deb                         
 libpcre2-8-0                   10.46-1ubuntu0.1                       deb                         
-libperl5.40                    5.40.1-7ubuntu0.4                      deb                         
+libperl5.40                    5.40.1-7ubuntu0.5                      deb                         
 libpng16-16t64                 1.6.57-1ubuntu0.1                      deb                         
 libproc2-0                     2:4.0.4-9ubuntu1                       deb                         
 libpsl5t64                     0.21.2-1.1build2                       deb                         
@@ -259,9 +259,9 @@ openssl-provider-legacy        3.5.5-1ubuntu3.7                       deb
 packaging                      26.4                                   python                      
 passwd                         1:4.17.4-2ubuntu3                      deb                         
 patch                          2.8-2build1                            deb                         
-perl                           5.40.1-7ubuntu0.4                      deb                         
-perl-base                      5.40.1-7ubuntu0.4                      deb                         
-perl-modules-5.40              5.40.1-7ubuntu0.4                      deb                         
+perl                           5.40.1-7ubuntu0.5                      deb                         
+perl-base                      5.40.1-7ubuntu0.5                      deb                         
+perl-modules-5.40              5.40.1-7ubuntu0.5                      deb                         
 pillow                         13.0.0                                 python                      
 pinentry-curses                1.3.2-3ubuntu1                         deb                         
 pip                            26.3                                   python                      
