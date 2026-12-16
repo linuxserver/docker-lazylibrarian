@@ -258,7 +258,7 @@ openssl                        3.5.5-1ubuntu3.8                       deb
 openssl-provider-legacy        3.5.5-1ubuntu3.8                       deb                         
 packaging                      26.4                                   python                      
 passwd                         1:4.17.4-2ubuntu3.1                    deb                         
-patch                          2.8-2ubuntu0.26.04.1                   deb                         
+patch                          2.8-2ubuntu0.26.04.2                   deb                         
 perl                           5.40.1-7ubuntu0.5                      deb                         
 perl-base                      5.40.1-7ubuntu0.5                      deb                         
 perl-modules-5.40              5.40.1-7ubuntu0.5                      deb                         
@@ -275,7 +275,7 @@ pydantic-core                  2.50.5                                 python
 pygments                       2.21.0                                 python                      
 pyopenssl                      26.5.1                                 python                      
 pyparsing                      3.3.3                                  python                      
-pypdf                          7.3.1                                  python                      
+pypdf                          7.4.0                                  python                      
 pysocks                        1.7.1                                  python                      
 python-dateutil                4.0.0                                  python                      
 python-magic                   0.4.27                                 python                      
@@ -288,7 +288,7 @@ python3.14                     3.14.4-1ubuntu0.2                      deb
 python3.14-minimal             3.14.4-1ubuntu0.2                      deb                         
 python3.14-venv                3.14.4-1ubuntu0.2                      deb                         
 pytz                           2026.6                                 python                      
-pyyaml                         6.0.4                                  python                      
+pyyaml                         6.0.5                                  python                      
 rapidfuzz                      3.14.7                                 python                      
 readline-common                8.3-4                                  deb                         
 requests                       2.34.2                                 python                      
@@ -314,7 +314,7 @@ tzdata                         2026.6                                 python
 tzdata                         2026f-0ubuntu0.26.04.1                 deb                         
 tzlocal                        5.4.5                                  python                      
 ubuntu-keyring                 2023.11.28.1build1                     deb                         
-urllib3                        2.8.0                                  python                      
+urllib3                        2.8.1                                  python                      
 util-linux                     2.41.3-3ubuntu2.4                      deb                         
 webencodings                   0.6.1                                  python                      
 wheel                          0.48.0                                 python                      
