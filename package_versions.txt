@@ -88,7 +88,7 @@ httpagentparser                1.9.9                                 python
 httpcore                       1.0.9                                 python                      
 httplib2                       0.32.1                                python                      
 httpx                          0.29.0                                python                      
-hyperframe                     6.1.0                                 python                      
+hyperframe                     6.2.0                                 python                      
 idna                           3.22                                  python                      
 init-system-helpers            1.69                                  deb                         
 irc                            20.5.0                                python                      
