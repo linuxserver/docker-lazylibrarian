@@ -6,7 +6,7 @@ annotated-doc                  0.0.7                                 python
 annotated-types                0.8.0                                 python                      
 anyio                          4.16.0                                python                      
 apprise                        2.4.0                                 python                      
-apscheduler                    3.11.3                                python                      
+apscheduler                    3.11.4                                python                      
 apt                            3.2.2ubuntu0.1                        deb                         
 apt-utils                      3.2.2ubuntu0.1                        deb                         
 base-files                     14ubuntu6.3                           deb                         
