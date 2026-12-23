@@ -64,7 +64,7 @@ gnu-coreutils                  9.7-3ubuntu2.1                        deb
 gnupg                          2.4.8-4ubuntu3.2                      deb                         
 gnupg-l10n                     2.4.8-4ubuntu3.2                      deb                         
 gnupg-utils                    2.4.8-4ubuntu3.2                      deb                         
-golang.org/x/net               v0.62.0                               go-module                   
+golang.org/x/net               v0.64.0                               go-module                   
 golang.org/x/sys               v0.50.0                               go-module                   
 golang.org/x/term              v0.48.0                               go-module                   
 googletrans                    4.0.2                                 python                      
@@ -100,7 +100,7 @@ jaraco-logging                 3.4.0                                 python
 jaraco-stream                  3.0.4                                 python                      
 jaraco-text                    4.3.0                                 python                      
 jq                             1.8.1-4ubuntu2.2                      deb                         
-krb5-locales                   1.22.1-2ubuntu4.3                     deb                         
+krb5-locales                   1.22.1-2ubuntu4.4                     deb                         
 langid                         1.1.6                                 python                      
 lazylibrarian                  2026.9.19                             python     (+1 duplicate)   
 less                           668-1build1                           deb                         
@@ -152,7 +152,7 @@ libgpg-error0                  1.58-2                                deb
 libgs-common                   10.06.0~dfsg-3ubuntu1.2               deb                         
 libgs10                        10.06.0~dfsg-3ubuntu1.2               deb                         
 libgs10-common                 10.06.0~dfsg-3ubuntu1.2               deb                         
-libgssapi-krb5-2               1.22.1-2ubuntu4.3                     deb                         
+libgssapi-krb5-2               1.22.1-2ubuntu4.4                     deb                         
 libhogweed6t64                 3.10.2-1                              deb                         
 libice6                        2:1.1.1-1build1                       deb                         
 libidn12                       1.43-2ubuntu0.26.04.1                 deb                         
@@ -163,10 +163,10 @@ libjbig2dec0                   0.20-1ubuntu0.26.04.1                 deb
 libjpeg-turbo8                 2.1.5-4ubuntu4                        deb                         
 libjpeg8                       8c-2ubuntu12                          deb                         
 libjq1                         1.8.1-4ubuntu2.2                      deb                         
-libk5crypto3                   1.22.1-2ubuntu4.3                     deb                         
+libk5crypto3                   1.22.1-2ubuntu4.4                     deb                         
 libkeyutils1                   1.6.3-6ubuntu3                        deb                         
-libkrb5-3                      1.22.1-2ubuntu4.3                     deb                         
-libkrb5support0                1.22.1-2ubuntu4.3                     deb                         
+libkrb5-3                      1.22.1-2ubuntu4.4                     deb                         
+libkrb5support0                1.22.1-2ubuntu4.4                     deb                         
 libksba8                       1.6.7-2build1                         deb                         
 libldap-common                 2.6.13+dfsg-0ubuntu0.26.04.1          deb                         
 libldap2                       2.6.13+dfsg-0ubuntu0.26.04.1          deb                         
@@ -236,7 +236,7 @@ libxxhash0                     0.8.3-2build1                         deb
 libzstd1                       1.5.7+dfsg-3ubuntu0.1                 deb                         
 locales                        2.43-2ubuntu2.8                       deb                         
 login                          1:4.16.0-2+really2.41.3-3ubuntu2.4    deb                         
-login.defs                     1:4.17.4-2ubuntu3.1                   deb                         
+login.defs                     1:4.17.4-2ubuntu3.2                   deb                         
 logsave                        1.47.2-3ubuntu4                       deb                         
 lxml                           6.2.1                                 python                      
 mako                           1.4.3                                 python                      
@@ -258,7 +258,7 @@ openssh-client                 1:10.2p1-2ubuntu3.8                   deb
 openssl                        3.5.5-1ubuntu3.8                      deb                         
 openssl-provider-legacy        3.5.5-1ubuntu3.8                      deb                         
 packaging                      26.4                                  python                      
-passwd                         1:4.17.4-2ubuntu3.1                   deb                         
+passwd                         1:4.17.4-2ubuntu3.2                   deb                         
 patch                          2.8-2ubuntu0.26.04.2                  deb                         
 perl                           5.40.1-7ubuntu0.7                     deb                         
 perl-base                      5.40.1-7ubuntu0.7                     deb                         
@@ -302,7 +302,7 @@ shellingham                    1.5.4                                 python
 six                            1.17.0                                python                      
 slskd-api                      0.2.4                                 python                      
 soupsieve                      4.1.6                                 python                      
-stdlib                         go1.27.4                              go-module                   
+stdlib                         go1.27.5                              go-module                   
 systemd-standalone-sysusers    259.9-0ubuntu0.1                      deb                         
 sysvinit-utils                 3.15-5ubuntu1                         deb                         
 tar                            1.35+dfsg-4ubuntu0.5                  deb                         
