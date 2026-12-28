@@ -3,7 +3,7 @@ RAR decompression library      3.93.0                                binary     
 Simple Launcher                1.1.0.14                              binary     (+5 duplicates)  
 adduser                        3.153ubuntu1                          deb                         
 annotated-doc                  0.0.7                                 python                      
-annotated-types                0.8.0                                 python                      
+annotated-types                0.9.0                                 python                      
 anyio                          4.16.0                                python                      
 apprise                        2.4.0                                 python                      
 apscheduler                    3.11.4                                python                      
