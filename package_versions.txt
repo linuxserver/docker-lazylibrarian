@@ -32,7 +32,7 @@ cron                           3.0pl1-200ubuntu1                     deb
 cron-daemon-common             3.0pl1-200ubuntu1                     deb                         
 cryptography                   51.0.1                                python                      
 curl                           8.18.0-1ubuntu2.9                     deb                         
-curl-cffi                      0.17.1                                python                      
+curl-cffi                      0.18.0                                python                      
 dash                           0.5.12-12ubuntu3                      deb                         
 dbus                           1.16.2-2ubuntu4.1                     deb                         
 dbus-bin                       1.16.2-2ubuntu4.1                     deb                         
