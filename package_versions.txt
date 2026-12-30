@@ -4,7 +4,7 @@ Simple Launcher                1.1.0.14                              binary     
 adduser                        3.153ubuntu1                          deb                         
 annotated-doc                  0.0.7                                 python                      
 annotated-types                0.9.0                                 python                      
-anyio                          4.16.0                                python                      
+anyio                          4.17.0                                python                      
 apprise                        2.4.0                                 python                      
 apscheduler                    3.11.4                                python                      
 apt                            3.2.2ubuntu0.1                        deb                         
@@ -211,7 +211,7 @@ libsepol2                      3.9-2                                 deb
 libsharpyuv0                   1.5.0-0.1build1                       deb                         
 libsm6                         2:1.2.6-1build1                       deb                         
 libsmartcols1                  2.41.3-3ubuntu2.4                     deb                         
-libsqlite3-0                   3.46.1-9ubuntu0.5                     deb                         
+libsqlite3-0                   3.46.1-9ubuntu0.7                     deb                         
 libss2                         1.47.2-3ubuntu4                       deb                         
 libssh2-1t64                   1.11.1-1ubuntu0.26.04.4               deb                         
 libssl3t64                     3.5.5-1ubuntu3.8                      deb                         
@@ -307,7 +307,7 @@ systemd-standalone-sysusers    259.9-0ubuntu0.1                      deb
 sysvinit-utils                 3.15-5ubuntu1                         deb                         
 tar                            1.35+dfsg-4ubuntu0.5                  deb                         
 tempora                        5.13.0                                python                      
-typer                          0.31.0                                python                      
+typer                          0.34.0                                python                      
 typer-slim                     0.24.0                                python                      
 typing-extensions              4.16.0                                python                      
 typing-inspection              0.4.5                                 python                      
