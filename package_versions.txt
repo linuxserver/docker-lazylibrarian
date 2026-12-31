@@ -102,7 +102,7 @@ jaraco-text                    4.3.0                                 python
 jq                             1.8.1-4ubuntu2.2                      deb                         
 krb5-locales                   1.22.1-2ubuntu4.4                     deb                         
 langid                         1.1.6                                 python                      
-lazylibrarian                  2026.9.19                             python     (+1 duplicate)   
+lazylibrarian                  2026.12.30                            python     (+1 duplicate)   
 less                           668-1build1                           deb                         
 levenshtein                    0.28.0                                python                      
 libacl1                        2.3.2-2                               deb                         
@@ -252,6 +252,7 @@ ncurses-base                   6.6+20251231-1                        deb
 ncurses-bin                    6.6+20251231-1                        deb                         
 netbase                        6.5build1                             deb                         
 netcat-openbsd                 1.234-1                               deb                         
+nh3                            0.3.8                                 python                      
 numpy                          2.6.0                                 python                      
 oauthlib                       4.0.1                                 python                      
 openssh-client                 1:10.2p1-2ubuntu3.8                   deb                         
