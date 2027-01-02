@@ -271,7 +271,7 @@ poppler-data                   0.4.12-1build1                        deb
 portend                        3.2.1                                 python                      
 procps                         2:4.0.4-9ubuntu1                      deb                         
 publicsuffix                   20260129.1928-1                       deb                         
-pycparser                      3.12                                  python                      
+pycparser                      3.13                                  python                      
 pydantic                       2.14.4                                python                      
 pydantic-core                  2.50.5                                python                      
 pygments                       2.21.1                                python                      
